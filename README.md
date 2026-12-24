@@ -19,3 +19,7 @@ One ball, one small round net, no sides. Your team has three touches to spike th
 ![Three teams on the beach at night](screenshots/night.jpg)
 
 ![Making a character](screenshots/character.jpg)
+
+## License
+
+[MIT](LICENSE), except the songs in `assets/music`, which are all rights reserved. The 3D models, sounds, font and Discord add-on keep their own licenses, found in their folders.

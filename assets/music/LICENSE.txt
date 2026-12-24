@@ -1,0 +1,4 @@
+Copyright (c) 2026 jlees. All rights reserved.
+
+The songs in this folder are not covered by the MIT License of the rest of this project.
+They may not be copied, reused or redistributed without permission.
