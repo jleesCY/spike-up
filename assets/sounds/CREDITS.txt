@@ -1,0 +1,11 @@
+All recordings here are Creative Commons Zero (CC0). Credit is not required.
+
+
+hover, click   computed for this game
+
+All the others are mixed by tools/sounds.py from recordings in:
+  Versilian Community Sample Library (VCSL), Versilian Studios and contributors   github.com/sgossner/VCSL
+      ball whistle, solo claps, slapstick, bongos, conga, darbuka, frame drum, toms, cajon, woodblock, cabasa, shaker, ocean drum
+  Sonic Pi's samples: perc_swash, by qubodup   freesound.org/people/qubodup/sounds/60009
+  The Designer's Choice, by Nicholas A. Judy: hand slaps, steps on grass, bodyfall on grass   archive.org/details/designers-choice-complete
+  Red Library, USC Cinema and Sunset Editorial: slaps (R15-17), steps in deep dirt (R19-19)   archive.org/details/Red_Library_Fights, Red_Library_Footsteps_4

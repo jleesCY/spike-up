@@ -1,0 +1,10 @@
+All recordings here are Creative Commons Zero (CC0), from opengameart.org. Credit is not required.
+Each was levelled to -24 LUFS and its end blended into its start so that it loops.
+
+surf      "Beach Ocean Waves" (from freesound.org/people/jasinski/sounds/18363)   opengameart.org/content/beach-ocean-waves
+          four waves, slowed and laid over one another above soft generated noise
+birds     "Ambient Bird Sounds" by isaiah658   opengameart.org/content/ambient-bird-sounds
+crickets  "Crickets Ambient Noise - Loopable"   opengameart.org/content/crickets-ambient-noise-loopable
+wind      "Park Ambiences" (park_ambience_wind)   opengameart.org/content/park-ambiences
+          low rumble and hiss filtered out
+hum       made for this game from filtered noise

@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://t2mmdkkw6ufl"]
+
+[ext_resource type="Script" uid="uid://c3yorbqgfgfbo" path="res://main.gd" id="1"]
+[ext_resource type="Script" uid="uid://bdkuv2kl7pn4x" path="res://ball.gd" id="2"]
+[ext_resource type="Script" uid="uid://c7oi8r264avdn" path="res://character.gd" id="3"]
+[ext_resource type="Script" uid="uid://75mdilg4i3xo" path="res://net.gd" id="4"]
+[ext_resource type="Script" uid="uid://cbjvr72ie1egg" path="res://view.gd" id="5"]
+
+[sub_resource type="StandardMaterial3D" id="ball_mat"]
+albedo_color = Color(1, 0.9, 0.2, 1)
+
+[sub_resource type="SphereMesh" id="ball"]
+material = SubResource("ball_mat")
+radius = 0.1
+height = 0.2
+
+[sub_resource type="StandardMaterial3D" id="aim_mat"]
+shading_mode = 0
+albedo_color = Color(1, 0.2, 0.2, 1)
+
+[sub_resource type="CylinderMesh" id="aim"]
+material = SubResource("aim_mat")
+top_radius = 0.12
+bottom_radius = 0.12
+height = 0.02
+
+[node name="Main" type="Node3D" unique_id=804616317]
+script = ExtResource("1")
+
+[node name="Camera" type="Camera3D" parent="." unique_id=189095621]
+script = ExtResource("5")
+
+[node name="Light" type="DirectionalLight3D" parent="." unique_id=1325551903]
+shadow_enabled = true
+
+[node name="Net" type="Node3D" parent="." unique_id=2110597794]
+script = ExtResource("4")
+
+[node name="Player" type="Node3D" parent="." unique_id=396673366]
+script = ExtResource("3")
+human = true
+
+[node name="Bot" type="Node3D" parent="." unique_id=1153014990]
+script = ExtResource("3")
+shirt = Color(0.9, 0.3, 0.25, 1)
+
+[node name="Partner" type="Node3D" parent="." unique_id=1818315483]
+script = ExtResource("3")
+
+[node name="Bot2" type="Node3D" parent="." unique_id=516477094]
+script = ExtResource("3")
+shirt = Color(0.9, 0.3, 0.25, 1)
+
+[node name="Ball" type="Node3D" parent="." unique_id=184140782]
+script = ExtResource("2")
+
+[node name="Mesh" type="MeshInstance3D" parent="Ball" unique_id=1613075602]
+mesh = SubResource("ball")
+
+[node name="Aim" type="MeshInstance3D" parent="." unique_id=1859978371]
+mesh = SubResource("aim")
